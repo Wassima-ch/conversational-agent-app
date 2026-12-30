@@ -1,0 +1,8 @@
+{
+  "clientId": "YOUR_UIPATH_CLIENT_ID",
+  "scope": "OR.Execution OR.Folders OR.Jobs ConversationalAgents Traces.Api",
+  "orgName": "YOUR_ORGANIZATION_NAME",
+  "tenantName": "YOUR_TENANT_NAME",
+  "baseUrl": "https://cloud.uipath.com",
+  "redirectUri": "http://localhost:5173/callback"
+}
